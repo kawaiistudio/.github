@@ -95,7 +95,7 @@ Prefab Optimizer · PC to Quest Converter · Video Animator · Menu Colorizer ·
 | Repository | What it is | Stack | License |
 |:--|:--|:--|:--|
 | [`KSUnityTools`](https://github.com/kawaiistudio/KSUnityTools) | Unity tools for VRChat creators, installed and updated from the Creator Companion | C# · Unity 2022.3 | MIT |
-| [`VRChatArchiveMod`](https://github.com/kawaiistudio/VRChatArchiveMod) | Our VRChat mod: the C# original, the native C++ engine and the module SDK | C++ · C# | MIT |
+| [`VRChatArchiveMod`](https://github.com/kawaiistudio/VRChatArchiveMod) | Our VRChat mod: the C# original and the native C++ engine | C++ · C# | MIT |
 
 Issues and pull requests are welcome on both. A short note in an issue before a large change saves everyone time.
 
