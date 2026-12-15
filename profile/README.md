@@ -1,209 +1,114 @@
-<!-- ══════════════════════════════════ HEADER ══════════════════════════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6fae,40:a855f7,70:00d9ff,100:ff6fae&height=210&section=header&text=KAWAII%20STUDIO&fontSize=72&fontColor=ffffff&fontAlignY=34&desc=Creative%20Engineering%20%C2%B7%20VRChat%20Tooling%20%C2%B7%20Open-Source%20Frameworks&descSize=17&descAlignY=56&descColor=ffe3f3&animation=fadeIn" />
+<img src="https://raw.githubusercontent.com/kawaiistudio/.github/profile-refresh/profile/assets/logo.webp" width="128" alt="Kawaii Studio" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=900&color=FF6FAE&center=true&vCenter=true&width=780&height=42&lines=Elite+developers+%26+creative+engineers;Bespoke+VFX%2C+shaders+%26+Unity+tooling;Open-source+frameworks+for+the+VR+community;We+build+what+others+only+dream+of." alt="typing" />
-</a>
+# Kawaii Studio
 
-<br/><br/>
+**Useful tools for developers and creators.**
 
-<img src="https://img.shields.io/badge/Studio-Creative_Engineering-ff6fae?style=flat-square&labelColor=0d1117" />
-&nbsp;
-<img src="https://img.shields.io/badge/Domain-VRChat_%26_VR-a855f7?style=flat-square&labelColor=0d1117" />
-&nbsp;
-<img src="https://img.shields.io/badge/Ethos-Open_Source-00d9ff?style=flat-square&labelColor=0d1117" />
-&nbsp;
-<img src="https://img.shields.io/badge/Status-%E2%97%8F_Shipping-2ecc71?style=flat-square&labelColor=0d1117" />
+We build apps, mods and Unity tools that take the repetitive work off your hands,<br/>
+and we put AI to work wherever it saves you time.
 
-<br/><br/>
-
-<a href="https://kawaiistudio.org"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Website-kawaiistudio.org-a855f7?style=for-the-badge&labelColor=0d1117" /></a>
-<a href="https://discord.gg/xAeJrSAgqG"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6fae,50:a855f7,100:00d9ff&height=2" />
+<a href="https://kawaiistudio.org"><img src="https://img.shields.io/badge/kawaiistudio.org-website-ff4fb8?style=for-the-badge&labelColor=140c29" alt="Website" /></a>
+<a href="https://archive.kawaiistudio.org/download/app"><img src="https://img.shields.io/badge/Kawaii_Studio_App-download-9a45f2?style=for-the-badge&labelColor=140c29" alt="Download the app" /></a>
+<a href="https://discord.gg/xAeJrSAgqG"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=140c29" alt="Discord" /></a>
 
 </div>
 
-<!-- ══════════════════════════════════ WEBSITE HERO ══════════════════════════════════ -->
-<div align="center">
+<a href="https://kawaiistudio.org/#kawaii-studio-mod"><img src="https://raw.githubusercontent.com/kawaiistudio/.github/profile-refresh/profile/assets/mod.webp" width="100%" alt="The Kawaii Studio Mod running inside VRChat" /></a>
 
-### 🌐 &nbsp;Our Home — [**kawaiistudio.org**](https://kawaiistudio.org)
-
-<a href="https://kawaiistudio.org">
-  <img width="90%" src="https://raw.githubusercontent.com/kawaiistudio/.github/main/profile/assets/kawaiistudio-hero.png" alt="kawaiistudio.org" />
-</a>
-
-<br/><br/>
-
-<a href="https://kawaiistudio.org"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VISIT_THE_SITE-KAWAIISTUDIO.ORG-a855f7?style=for-the-badge&labelColor=0d1117&logoColor=white" height="34" /></a>
-
-</div>
-
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6fae,50:a855f7,100:00d9ff&height=2" /></div>
-
-<!-- ══════════════════════════════════ ABOUT ══════════════════════════════════ -->
-## &nbsp;◈&nbsp;&nbsp;Who We Are
-
-**Kawaii Studio** is a collective of elite developers and creative engineers pushing the limits of the VRChat digital frontier. We craft **bespoke VFX, shaders, avatars, tooling and open-source frameworks** — and ship production platforms that power the community. Everything here is built by the studio **and our open-source contributors** 💜
+## What we make
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**What we build**
-- 🎨 &nbsp;Bespoke **VFX, shaders & avatar systems**
-- 🛠️ &nbsp;**Unity tooling** & editor automation
-- 🧰 &nbsp;**Open-source frameworks** for creators
-- 🌐 &nbsp;Full-stack **platforms & infrastructure**
+### Kawaii Studio App
+
+<img src="https://img.shields.io/badge/price-free-2ecc71?style=flat-square&labelColor=140c29" alt="Free" /> <img src="https://img.shields.io/badge/Windows-10_%2F_11-9a45f2?style=flat-square&labelColor=140c29" alt="Windows 10 / 11" />
+
+One desktop app for VRChat, Cyberpunk 2077, League of Legends and Minecraft, with the only 100% repair of a VRChat asset back to a complete Unity project.
+
+Scene Editor · Reuploader · Cache viewer · Auto Archiver · Asset Request · Backup and restore · OSC chatbox, haptics and bots · Lua and C IDE · Send to Unity
+
+It updates itself and speaks 7 languages.
+
+**[Download](https://archive.kawaiistudio.org/download/app)** · [Guide](https://archive.kawaiistudio.org/documentation.html)
 
 </td>
-<td width="50%" valign="top">
+<td width="34%" valign="top">
 
-**How we work**
-- ⚡ &nbsp;Ship fast · engineer for scale
-- 🔒 &nbsp;Reliability & security first
-- 🧩 &nbsp;Automation over repetition
-- 💜 &nbsp;Built by creators, for creators
+### Kawaii Studio Mod
+
+<img src="https://img.shields.io/badge/price-%245_%2F_month-ff4fb8?style=flat-square&labelColor=140c29" alt="$5 a month" /> <img src="https://img.shields.io/badge/open_source-MIT-9a45f2?style=flat-square&labelColor=140c29" alt="Open source, MIT" />
+
+Everything the app does, right inside VRChat, on panels around you: players list, avatars, instance log, radar, auto archiver, live events.
+
+The cheapest mod in VRChat, with its source on GitHub, and you can write your own modules for it.
+
+**[Source](https://github.com/kawaiistudio/VRChatArchiveMod)** · [See it](https://kawaiistudio.org/#kawaii-studio-mod)
+
+</td>
+<td width="33%" valign="top">
+
+### KS Unity Tools
+
+<img src="https://img.shields.io/badge/price-free-2ecc71?style=flat-square&labelColor=140c29" alt="Free" /> <img src="https://img.shields.io/badge/open_source-MIT-9a45f2?style=flat-square&labelColor=140c29" alt="Open source, MIT" />
+
+Unity tools for VRChat creators. One click in the Creator Companion and they are in your project; every new version arrives as an update.
+
+Prefab Optimizer · PC to Quest Converter · Video Animator · Menu Colorizer · GLB to FBX · Tail Animator to PhysBones
+
+**[Add to the Creator Companion](https://kawaiistudio.github.io/KSUnityTools/add.html)** · [Source](https://github.com/kawaiistudio/KSUnityTools)
 
 </td>
 </tr>
 </table>
 
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6fae,50:a855f7,100:00d9ff&height=2" /></div>
+## The mod: $5 a month, and the source is yours to read
 
-<!-- ══════════════════════════════════ PROJECTS ══════════════════════════════════ -->
-## &nbsp;◈&nbsp;&nbsp;What We've Built
+| | |
+|:--|:--|
+| **$5 a month** | That is the whole price: the Supporter rank. Nothing in VRChat is cheaper, and the first hour is free. |
+| **Open source** | The code is in [`VRChatArchiveMod`](https://github.com/kawaiistudio/VRChatArchiveMod) under the MIT license. Read it, build it, check what it does on your PC. |
+| **Your own modules** | Write a feature in C or Lua in the app's built-in IDE and press Build. It gets its own section in the Quick Menu, its settings are saved with the mod's, and a module that crashes is switched off while the game keeps running. |
+| **35 modules built in** | Each one is a card you switch on or off from the Archive tab of the Quick Menu. |
 
-<div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
+<sub>Unofficial and local-only. Not affiliated with VRChat Inc.</sub>
 
-### 🛠️&nbsp; [KS Unity Tools](https://github.com/kawaiistudio/KSUnityTools)
-<a href="https://github.com/kawaiistudio/KSUnityTools"><img src="https://img.shields.io/badge/OPEN_SOURCE-GitHub-00d9ff?style=flat-square&logo=github&labelColor=0d1117" /></a>
+## KS Unity Tools
 
-Official Unity tooling suite — editor extensions, automation scripts & utilities that streamline VRChat avatar and world creation workflows.
+<a href="https://github.com/kawaiistudio/KSUnityTools"><img src="https://raw.githubusercontent.com/kawaiistudio/.github/profile-refresh/profile/assets/ksut.webp" width="100%" alt="KS Unity Tools" /></a>
 
-`C#` &nbsp;`Unity Editor` &nbsp;`VPM`
+- **Kawaii Studio Link**: the app's Scene Editor sends an avatar or a world straight into your Unity project, and Unity sends your build back to test it.
+- **PC to Quest Converter**: a Quest version of your PC avatar in one click, with VRChat's own performance rank before and after.
+- **Prefab Optimizer, Video Animator, Menu Colorizer, GLB to FBX, Tail Animator to PhysBones, Texture Asset to PNG, Contact Scanner, Ultimate Constraint Tool**, and custom shader editors.
+- A Studio Manager that installs, updates and opens every tool, in 7 languages.
 
-</td>
-<td width="50%" valign="top">
+## AI where it helps
 
-### 🔍&nbsp; [VRCST](https://github.com/kawaiistudio/VRCST)
-<a href="https://github.com/kawaiistudio/VRCST"><img src="https://img.shields.io/badge/OPEN_SOURCE-GitHub-a855f7?style=flat-square&logo=github&labelColor=0d1117" /></a>
+- **Capri**, our AI companion: she lives on your desktop, talks, plays and keeps you company, and she follows you into Cyberpunk 2077 with CapriMod. The app installs and sets up both in one click.
+- **Custom modules with an IDE**: the mod and the app are built to be extended, so the feature you need is a short script away.
 
-**VRChat Swiss Tool** — a power-user suite: friend management, group tools, blacklist manager and deep VRChat API automation.
+## Open source
 
-`Python` &nbsp;`VRChat API` &nbsp;`Automation`
+| Repository | What it is | Stack | License |
+|:--|:--|:--|:--|
+| [`KSUnityTools`](https://github.com/kawaiistudio/KSUnityTools) | Unity tools for VRChat creators, installed and updated from the Creator Companion | C# · Unity 2022.3 | MIT |
+| [`VRChatArchiveMod`](https://github.com/kawaiistudio/VRChatArchiveMod) | Our VRChat mod: the C# original, the native C++ engine and the module SDK | C++ · C# | MIT |
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Issues and pull requests are welcome on both. A short note in an issue before a large change saves everyone time.
 
-### 🎀&nbsp; [Kawaii Studio](https://kawaiistudio.org)
-<a href="https://kawaiistudio.org"><img src="https://img.shields.io/badge/LIVE-kawaiistudio.org-ff6fae?style=flat-square&labelColor=0d1117" /></a>
+## Platforms and communities we support
 
-Our home base — portfolio, tools and creative frameworks for the VRChat community, fully self-hosted.
-
-`React` &nbsp;`Vite` &nbsp;`WebGL`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐&nbsp; [VRChat Archive](https://vrchatarchive.org)
-<a href="https://vrchatarchive.org"><img src="https://img.shields.io/badge/LIVE-vrchatarchive.org-2ecc71?style=flat-square&labelColor=0d1117" /></a>
-
-The largest VRChat asset preservation platform — real-time search, automated archival pipelines & Discord-integrated tooling.
-
-`Python` &nbsp;`FastAPI` &nbsp;`Caddy`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🎬&nbsp; [VRChat ERP](https://vrchaterp.org) &nbsp;<img src="https://img.shields.io/badge/18%2B-NSFW-ff3860?style=flat-square&labelColor=0d1117" />
-<a href="https://vrchaterp.org"><img src="https://img.shields.io/badge/LIVE-vrchaterp.org-2ecc71?style=flat-square&labelColor=0d1117" /></a>
-
-High-traffic adult video platform for the VRChat community — engineered for **SEO at scale** (per-video `VideoObject` schema, video sitemaps), fast streaming and a fully self-hosted backend.
-
-`Python` &nbsp;`SEO` &nbsp;`Video Streaming` &nbsp;`Caddy`
-
-</td>
-</tr>
-</table>
-</div>
-
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6fae,50:a855f7,100:00d9ff&height=2" /></div>
-
-<!-- ══════════════════════════════════ CONTRIBUTORS ══════════════════════════════════ -->
-## &nbsp;◈&nbsp;&nbsp;Built by the Community
-
-Our open-source projects are powered by developers who believe in what we build. **Every contributor makes the VR community better.**
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-
-**KS Unity Tools**
-
-<a href="https://github.com/kawaiistudio/KSUnityTools/graphs/contributors"><img src="https://contrib.rocks/image?repo=kawaiistudio/KSUnityTools" /></a>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-**VRCST**
-
-<a href="https://github.com/kawaiistudio/VRCST/graphs/contributors"><img src="https://contrib.rocks/image?repo=kawaiistudio/VRCST" /></a>
-
-</td>
-</tr>
-</table>
+- **[VRChat Archive](https://archive.kawaiistudio.org)**: VRChat avatars, worlds and assets, preserved and searchable.
+- **[Divine Skins](https://divineskins.gg)**: the home of community mods and custom skins. We make skins for it, one game after another.
+- **[Modakawa](https://www.modakawa.com)**: kawaii, Harajuku and alternative fashion.
+- **[OSINT Directory](https://kawaiistudio.org/osint)**: 1,400+ open-source intelligence tools in 78 categories.
+- **[Chub.ai](https://chub.ai/)** and **[Kawaii Client](https://www.9minecraft.net/kawaii-client/)**.
 
 <div align="center">
 
-### 🤝 &nbsp;Want to contribute?
-
-We welcome devs who want to build with us on our open-source projects.
-Open an issue, submit a PR, or hop in the Discord — **let's create something insane together.**
-
-<a href="https://github.com/kawaiistudio/KSUnityTools/issues"><img src="https://img.shields.io/badge/Contribute-Open_an_Issue-ff6fae?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
-<a href="https://discord.gg/xAeJrSAgqG"><img src="https://img.shields.io/badge/Discuss-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-
-</div>
-
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6fae,50:a855f7,100:00d9ff&height=2" /></div>
-
-<!-- ══════════════════════════════════ STACK ══════════════════════════════════ -->
-## &nbsp;◈&nbsp;&nbsp;Tech Arsenal
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cs,python,js,ts,unity,dotnet,react,vite,nodejs,fastapi,tailwind,cloudflare,nginx,docker,git,blender&theme=dark&perline=8" />
-
-</div>
-
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6fae,50:a855f7,100:00d9ff&height=2" /></div>
-
-<!-- ══════════════════════════════════ CONNECT ══════════════════════════════════ -->
-## &nbsp;◈&nbsp;&nbsp;Connect
-
-<div align="center">
-
-<a href="https://kawaiistudio.org"><img src="https://img.shields.io/badge/Website-kawaiistudio.org-a855f7?style=for-the-badge&labelColor=0d1117" /></a>
-<a href="https://discord.gg/xAeJrSAgqG"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-<a href="https://t.me/kawaiistudio"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="https://github.com/KaichiSama"><img src="https://img.shields.io/badge/Founder-@KaichiSama-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</div>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,40:a855f7,70:ff6fae,100:00d9ff&height=120&section=footer&text=We%20build%20what%20others%20only%20dream%20of.&fontSize=18&fontColor=ffffff&fontAlignY=72" />
-
-<sub>💜 <em>Kawaii Studio — crafted with passion for the VR community.</em></sub>
+[Website](https://kawaiistudio.org) · [Discord](https://discord.gg/xAeJrSAgqG) · [Telegram](https://t.me/kawaiistudio) · [@KaichiSama](https://github.com/KaichiSama)
 
 </div>
