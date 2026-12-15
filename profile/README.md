@@ -72,7 +72,7 @@ Prefab Optimizer · PC to Quest Converter · Video Animator · Menu Colorizer ·
 | **$5 a month** | That is the whole price: the Supporter rank. Nothing in VRChat is cheaper, and the first hour is free. |
 | **Open source** | The code is in [`VRChatArchiveMod`](https://github.com/kawaiistudio/VRChatArchiveMod) under the MIT license. Read it, build it, check what it does on your PC. |
 | **Your own modules** | Write a feature in C or Lua in the app's built-in IDE and press Build. It gets its own section in the Quick Menu, its settings are saved with the mod's, and a module that crashes is switched off while the game keeps running. |
-| **35 modules built in** | Each one is a card you switch on or off from the Archive tab of the Quick Menu. |
+| **72 modules, 35 menu sections** | The engine registers 72 modules. Its 35 menu sections are written with the same SDK you get, and their sources are in the repository as examples to copy. |
 
 <sub>Unofficial and local-only. Not affiliated with VRChat Inc.</sub>
 
@@ -93,7 +93,7 @@ Prefab Optimizer · PC to Quest Converter · Video Animator · Menu Colorizer ·
 | Repository | What it is | Stack | License |
 |:--|:--|:--|:--|
 | [`KSUnityTools`](https://github.com/kawaiistudio/KSUnityTools) | Unity tools for VRChat creators, installed and updated from the Creator Companion | C# · Unity 2022.3 | MIT |
-| [`VRChatArchiveMod`](https://github.com/kawaiistudio/VRChatArchiveMod) | Our VRChat mod: the C# original and the native C++ engine | C++ · C# | MIT |
+| [`VRChatArchiveMod`](https://github.com/kawaiistudio/VRChatArchiveMod) | Our VRChat mod: the native C++ engine, its custom-module SDK and the C# original | C++ · C# | MIT |
 
 Issues and pull requests are welcome on both. A short note in an issue before a large change saves everyone time.
 
