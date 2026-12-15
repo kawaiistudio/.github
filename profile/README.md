@@ -38,13 +38,13 @@ It updates itself and speaks 7 languages.
 
 ### Kawaii Studio Mod
 
-<img src="https://img.shields.io/badge/price-%245_%2F_month-ff4fb8?style=flat-square&labelColor=140c29" alt="$5 a month" /> <img src="https://img.shields.io/badge/module_SDK-open-9a45f2?style=flat-square&labelColor=140c29" alt="Open module SDK" />
+<img src="https://img.shields.io/badge/price-%245_%2F_month-ff4fb8?style=flat-square&labelColor=140c29" alt="$5 a month" /> <img src="https://img.shields.io/badge/modules-open_source-9a45f2?style=flat-square&labelColor=140c29" alt="Open-source modules" />
 
 Everything the app does, right inside VRChat, on panels around you: players list, avatars, instance log, radar, auto archiver, live events.
 
-The cheapest mod in VRChat, and you can write your own modules for it with the open SDK.
+The cheapest mod in VRChat. Its feature modules are open source, and you can write your own with the SDK.
 
-**[Module SDK](https://github.com/kawaiistudio/VRChatArchiveMod/tree/main/cpp/native/sdk)** · [See it](https://kawaiistudio.org/#kawaii-studio-mod)
+**[Modules](https://github.com/kawaiistudio/VRChatArchiveMod/tree/main/modules)** · [SDK](https://github.com/kawaiistudio/VRChatArchiveMod/tree/main/cpp/native/sdk) · [See it](https://kawaiistudio.org/#kawaii-studio-mod)
 
 </td>
 <td width="33%" valign="top">
@@ -63,14 +63,15 @@ Prefab Optimizer · PC to Quest Converter · Video Animator · Menu Colorizer ·
 </tr>
 </table>
 
-## The mod: $5 a month, and yours to extend
+## The mod: $5 a month, open modules, yours to extend
 
 <a href="https://kawaiistudio.org/#kawaii-studio-mod"><img src="https://raw.githubusercontent.com/kawaiistudio/.github/main/profile/assets/mod.webp" width="100%" alt="The Kawaii Studio Mod running inside VRChat" /></a>
 
 | | |
 |:--|:--|
 | **$5 a month** | That is the whole price: the Supporter rank. Nothing in VRChat is cheaper, and the first hour is free. |
-| **Open SDK** | The [module SDK](https://github.com/kawaiistudio/VRChatArchiveMod/tree/main/cpp/native/sdk) is on GitHub under the MIT license: the guide, the API header, a complete example and the sources of the mod's 35 menu sections. The original C# mod is open there too; the engine that runs today is closed. |
+| **Open modules** | The source of [34 feature modules](https://github.com/kawaiistudio/VRChatArchiveMod/tree/main/modules) is on GitHub under the MIT license, as they ship: fly, ESP, radar, soundboard and the rest. Read what each one does. The engine that runs them is closed. |
+| **Open SDK** | The [module SDK](https://github.com/kawaiistudio/VRChatArchiveMod/tree/main/cpp/native/sdk) is there too: the guide, the API header, a complete example and the sources of the mod's 35 menu sections. |
 | **Your own modules** | Write a feature in C or Lua in the app's built-in IDE and press Build. It gets its own section in the Quick Menu, its settings are saved with the mod's, and a module that crashes is switched off while the game keeps running. |
 | **35 menu sections to copy from** | The mod's own menu sections are written with the same SDK you get, and their sources are in the repository as examples. |
 
@@ -93,7 +94,7 @@ Prefab Optimizer · PC to Quest Converter · Video Animator · Menu Colorizer ·
 | Repository | What it is | Stack | License |
 |:--|:--|:--|:--|
 | [`KSUnityTools`](https://github.com/kawaiistudio/KSUnityTools) | Unity tools for VRChat creators, installed and updated from the Creator Companion | C# · Unity 2022.3 | MIT |
-| [`VRChatArchiveMod`](https://github.com/kawaiistudio/VRChatArchiveMod) | The open side of our VRChat mod: the custom-module SDK, the original C# mod and the first native engine | C · C# · C++ | MIT |
+| [`VRChatArchiveMod`](https://github.com/kawaiistudio/VRChatArchiveMod) | The open side of our VRChat mod: 34 feature modules, the custom-module SDK and the original C# mod | C++ · C# · C | MIT |
 
 Issues and pull requests are welcome on both. A short note in an issue before a large change saves everyone time.
 
