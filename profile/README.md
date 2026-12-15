@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kawaiistudio/.github/profile-refresh/profile/assets/logo.webp" width="128" alt="Kawaii Studio" />
+<a href="https://kawaiistudio.org"><img src="https://raw.githubusercontent.com/kawaiistudio/.github/main/profile/assets/banner.webp" width="100%" alt="Kawaii Studio" /></a>
 
 # Kawaii Studio
 
@@ -14,8 +14,6 @@ and we put AI to work wherever it saves you time.
 <a href="https://discord.gg/xAeJrSAgqG"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=140c29" alt="Discord" /></a>
 
 </div>
-
-<a href="https://kawaiistudio.org/#kawaii-studio-mod"><img src="https://raw.githubusercontent.com/kawaiistudio/.github/profile-refresh/profile/assets/mod.webp" width="100%" alt="The Kawaii Studio Mod running inside VRChat" /></a>
 
 ## What we make
 
@@ -67,6 +65,8 @@ Prefab Optimizer · PC to Quest Converter · Video Animator · Menu Colorizer ·
 
 ## The mod: $5 a month, and the source is yours to read
 
+<a href="https://kawaiistudio.org/#kawaii-studio-mod"><img src="https://raw.githubusercontent.com/kawaiistudio/.github/main/profile/assets/mod.webp" width="100%" alt="The Kawaii Studio Mod running inside VRChat" /></a>
+
 | | |
 |:--|:--|
 | **$5 a month** | That is the whole price: the Supporter rank. Nothing in VRChat is cheaper, and the first hour is free. |
@@ -77,8 +77,6 @@ Prefab Optimizer · PC to Quest Converter · Video Animator · Menu Colorizer ·
 <sub>Unofficial and local-only. Not affiliated with VRChat Inc.</sub>
 
 ## KS Unity Tools
-
-<a href="https://github.com/kawaiistudio/KSUnityTools"><img src="https://raw.githubusercontent.com/kawaiistudio/.github/profile-refresh/profile/assets/ksut.webp" width="100%" alt="KS Unity Tools" /></a>
 
 - **Kawaii Studio Link**: the app's Scene Editor sends an avatar or a world straight into your Unity project, and Unity sends your build back to test it.
 - **PC to Quest Converter**: a Quest version of your PC avatar in one click, with VRChat's own performance rank before and after.
